@@ -1,0 +1,131 @@
+/*ESTILO GENERAL*/
+body {
+  font-family: "Segoe UI", "Noto Sans", sans-serif;
+  background: linear-gradient(180deg, #0a0c1b 0%, #1c2333 100%);
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: "Cinzel", serif;
+  color: #f7d774; /* dorado Genshin */
+  text-shadow: 0 0 10px rgba(255, 215, 118, 0.4);
+}
+
+/*NAVBAR*/
+.navbar {
+  background: rgba(0, 0, 0, 0.95);
+  border-bottom: 2px solid #f7d774;
+}
+
+.navbar-brand {
+  font-family: "Cinzel", serif;
+  color: #f7d774 !important;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.nav-link {
+  color: #ddd !important;
+  transition: color 0.3s;
+}
+.nav-link:hover {
+  color: #f7d774 !important;
+}
+
+/*HERO SECTION*/
+section.container {
+  background: url('https://upload-os-bbs.hoyolab.com/upload/2024/11/03/186395557/2c7202f552e778f58ece8f080e805b53_6730121051368670729.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70') no-repeat center/cover;
+  border-radius: 16px;
+  padding: 4rem 2rem;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+section.container h1 {
+  font-size: 3rem;
+  color: #fff;
+}
+
+/*Botón trailer*/
+.btn-primary {
+  background: linear-gradient(90deg, #5aa9e6, #f7d774);
+  border: none;
+  font-weight: bold;
+  color: #0a0c1b;
+  text-shadow: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+.btn-primary:hover {
+  background: linear-gradient(90deg, #f7d774, #5aa9e6);
+  transform: scale(1.05);
+}
+
+/*TARJETAS DE CARACTERÍSTICAS*/
+.card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 16px;
+  color: #eee;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(247, 215, 116, 0.3);
+}
+.card-title {
+  color: #f7d774;
+}
+
+/*RESEÑAS (CARRUSEL)*/
+#reseñas {
+  background: linear-gradient(180deg, #1c2333, #0a0c1b);
+  border-top: 2px solid #f7d774;
+  border-bottom: 2px solid #f7d774;
+}
+blockquote p {
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #f5f5f5;
+}
+.blockquote-footer {
+  color: #f7d774;
+}
+
+/*FORMULARIO */
+form {
+  background: rgba(255,255,255,0.05);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+form label {
+  color: #f7d774;
+}
+form input {
+  background: rgba(0,0,0,0.5);
+  border: 1px solid #f7d774;
+  color: #fff;
+}
+form input:focus {
+  border-color: #5aa9e6;
+  box-shadow: 0 0 10px #5aa9e6;
+}
+
+/* FOOTER */
+footer {
+  background: #0a0c1b;
+  border-top: 2px solid #f7d774;
+}
+footer p {
+  margin: 0;
+  color: #ccc;
+}
+footer a {
+  color: #f7d774;
+  font-size: 1.4rem;
+  transition: color 0.3s;
+}
+footer a:hover {
+  color: #5aa9e6;
+}
